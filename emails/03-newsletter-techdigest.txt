@@ -1,0 +1,10 @@
+Tech Digest — Edisi Desember 2026
+
+ARTIKEL UTAMA: Kenapa HTML Email Masih Pakai Tabel di 2026
+Flexbox dan grid gagal di Outlook klasik (mesin render Word).
+
+- Tutorial: Bulletproof Button untuk Outlook (VML + conditional MSO)
+- QA: Checklist 9 tes sebelum kirim (ukuran <102 KB, alt text, preheader, dark mode, plain text)
+- Deliverability: SPF, DKIM, DMARC dalam bahasa sederhana
+
+Atur preferensi / berhenti berlangganan: [tautan]
